@@ -2169,22 +2169,7 @@
     }
 
 
-    /* =============================================
-       V23: MOBILE & DESKTOP VIDEO ALIGNMENT + THUMBNAILS
-    ============================================= */
-    .carousel-track {
-      display: flex;
-      flex-direction: row;
-      align-items: stretch;
-      gap: 16px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      scroll-behavior: smooth;
-      -webkit-overflow-scrolling: touch;
-      width: 100%;
-    }
-
-    .video-slide {
+        .video-slide {
       flex: 0 0 calc(50% - 8px);
       width: calc(50% - 8px);
       max-width: calc(50% - 8px);
@@ -2285,23 +2270,7 @@
     }
 
 
-    /* =============================================
-       V24: FULL-BLEED SHOWREEL POSTER & IFRAME FIX
-    ============================================= */
-    .reel-card.reel-embed {
-      display: block;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      height: auto;
-      padding: 0;
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--radius-lg);
-      background: #0b1120;
-      box-shadow: var(--shadow-lg);
-    }
-
-    .reel-poster-btn {
+        .reel-poster-btn {
       position: relative;
       display: block;
       width: 100%;
@@ -2423,22 +2392,7 @@
     }
 
 
-    /* =============================================
-       V25: COHESIVE THEME + UNIVERSAL MOBILE FIT
-    ============================================= */
-    .hero-mode-pill {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 600;
-      color: var(--text);
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      padding: 5px 11px;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
-
-    .btn-accent {
+        .btn-accent {
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
       color: #ffffff !important;
       box-shadow: 0 4px 14px rgba(15, 23, 42, 0.18) !important;
@@ -2573,19 +2527,7 @@
     }
 
 
-    /* =============================================
-       V26: BULLETPROOF 16:9 VIDEO & POSTER FIT
-    ============================================= */
-    .vp-box {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background: #0f172a;
-      overflow: hidden;
-      flex-shrink: 0;
-    }
-
-    .vp-box > button.video-poster-btn,
+        .vp-box > button.video-poster-btn,
     .vp-box > button.reel-poster-btn {
       position: absolute !important;
       inset: 0 !important;
@@ -2654,6 +2596,328 @@
         height: 44px !important;
         font-size: 0.92rem !important;
       }
+    }
+
+
+    /* =============================================
+       V29: TUNED DIMENSIONS, ALIGNMENT & MOBILE FIT
+       Single clean rule set for all video sections
+    ============================================= */
+    .reel-card.reel-embed {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      height: auto !important;
+      padding: 0 !important;
+      margin: 0 auto 36px !important;
+      position: relative !important;
+      overflow: hidden !important;
+      border-radius: var(--radius-lg) !important;
+      background: #0f172a !important;
+      box-shadow: var(--shadow-lg) !important;
+    }
+
+    .carousel-track {
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: stretch !important;
+      gap: 16px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 !important;
+      padding: 0 0 8px 0 !important;
+      overflow-x: auto !important;
+      scroll-snap-type: x mandatory !important;
+      scroll-behavior: smooth !important;
+      -webkit-overflow-scrolling: touch !important;
+    }
+
+    .video-slide {
+      flex: 0 0 calc(50% - 8px) !important;
+      width: calc(50% - 8px) !important;
+      max-width: calc(50% - 8px) !important;
+      min-width: 0 !important;
+      margin: 0 !important;
+      background: var(--surface) !important;
+      border: 1px solid rgba(226, 232, 240, 0.9) !important;
+      border-radius: var(--radius-md) !important;
+      overflow: hidden !important;
+      box-shadow: var(--shadow-xs) !important;
+      display: flex !important;
+      flex-direction: column !important;
+    }
+
+    .vp-box {
+      position: relative !important;
+      width: 100% !important;
+      height: 0 !important;
+      padding-bottom: 56.25% !important;
+      margin: 0 !important;
+      background: #0f172a !important;
+      overflow: hidden !important;
+      flex-shrink: 0 !important;
+    }
+
+    .vp-box > button.video-poster-btn,
+    .vp-box > button.reel-poster-btn {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      border: 0 !important;
+      display: block !important;
+      background: transparent !important;
+      cursor: pointer !important;
+    }
+
+    .vp-box > iframe {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-width: 100% !important;
+      max-height: 100% !important;
+      border: 0 !important;
+      display: block !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .video-slide-foot {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+      padding: 10px 14px !important;
+      margin-top: auto !important;
+      flex-wrap: nowrap !important;
+    }
+
+    .video-slide-foot span {
+      white-space: nowrap !important;
+      overflow: hidden !important;
+      text-overflow: ellipsis !important;
+    }
+
+    @media (max-width: 780px) {
+      .container {
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+      }
+      .reel-card.reel-embed {
+        border-radius: 14px !important;
+        margin-bottom: 24px !important;
+      }
+      .work-block {
+        margin-top: 32px !important;
+      }
+      .video-subgroup {
+        margin-top: 22px !important;
+      }
+      .video-subhead {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+        margin-bottom: 10px !important;
+      }
+      .carousel-controls {
+        margin-left: auto !important;
+        gap: 6px !important;
+      }
+      .carousel-track {
+        gap: 12px !important;
+        padding: 0 0 8px 0 !important;
+      }
+      .video-slide {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        border-radius: 14px !important;
+        scroll-snap-align: center !important;
+      }
+      .vp-box {
+        width: 100% !important;
+        height: 0 !important;
+        padding-bottom: 56.25% !important;
+      }
+      .video-slide-foot {
+        padding: 9px 12px !important;
+        font-size: 0.68rem !important;
+      }
+      .reel-hud-top {
+        top: 10px !important;
+        left: 10px !important;
+        right: 10px !important;
+      }
+      .reel-hud-top span:last-child {
+        display: none !important;
+      }
+      .reel-play-ring {
+        width: 52px !important;
+        height: 52px !important;
+        font-size: 1.05rem !important;
+      }
+      .reel-cta-title {
+        font-size: 1.05rem !important;
+      }
+      .reel-cta-sub {
+        font-size: 0.64rem !important;
+      }
+      .video-play-circle {
+        width: 44px !important;
+        height: 44px !important;
+        font-size: 0.92rem !important;
+      }
+      .video-poster-title {
+        font-size: 0.82rem !important;
+        bottom: 22px !important;
+      }
+      .video-poster-sub {
+        font-size: 0.6rem !important;
+        bottom: 6px !important;
+      }
+      .carousel-hint {
+        text-align: center !important;
+        font-size: 0.64rem !important;
+      }
+    }
+
+    /* =============================================
+       V30: HYBRID PLAYBACK
+       Desktop (>780px): inline in-place player
+       Mobile (<=780px): full-screen popup modal
+    ============================================= */
+    .video-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .video-modal.is-open {
+      display: flex;
+    }
+
+    .video-modal-dialog {
+      width: 100%;
+      max-width: 960px;
+      background: #0f172a;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+      color: #ffffff;
+    }
+
+    .video-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      background: #0b1120;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .video-modal-title {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #f8fafc;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .video-modal-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .video-modal-drive {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #fbbf24;
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      white-space: nowrap;
+    }
+
+    .video-modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 1.25rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-modal-stage {
+      position: relative;
+      width: 100%;
+      height: 0;
+      padding-bottom: 56.25%;
+      background: #000000;
+    }
+
+    .video-modal-stage iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .video-modal-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: #0b1120;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: #94a3b8;
+    }
+
+    .video-modal-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .video-modal-nav button {
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .video-modal-nav button:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
     }
 
   </style>
@@ -2811,7 +3075,7 @@
           <span class="reel-center-cta">
             <span class="reel-play-ring" aria-hidden="true">&#9654;</span>
             <span class="reel-cta-title">Featured Showreel</span>
-            <span class="reel-cta-sub">Tap to play master cut directly</span>
+            <span class="reel-cta-sub">Play Showreel</span>
           </span>
           <span class="reel-hud-bar-bottom" aria-hidden="true"></span>
         </button>
@@ -3548,6 +3812,28 @@
     </div>
   </footer>
 
+  
+  <!-- Mobile-Only Full-Screen Video Modal -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-dialog">
+      <div class="video-modal-head">
+        <div class="video-modal-title" id="videoModalTitle">Video Player</div>
+        <div class="video-modal-actions">
+          <a class="video-modal-drive" id="videoModalDrive" href="#" target="_blank" rel="noopener noreferrer">Drive &nearr;</a>
+          <button type="button" class="video-modal-close" id="videoModalClose" aria-label="Close video player">&times;</button>
+        </div>
+      </div>
+      <div class="video-modal-stage" id="videoModalStage"></div>
+      <div class="video-modal-foot">
+        <span id="videoModalCounter">1 / 1</span>
+        <div class="video-modal-nav">
+          <button type="button" id="videoModalPrev">&lsaquo; Prev</button>
+          <button type="button" id="videoModalNext">Next &rsaquo;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status" aria-live="polite">Email copied to clipboard</div>
 
   <script>
@@ -3631,18 +3917,79 @@
       });
     }
 
+    const videoModal = document.getElementById('videoModal');
+    const videoModalTitle = document.getElementById('videoModalTitle');
+    const videoModalStage = document.getElementById('videoModalStage');
+    const videoModalDrive = document.getElementById('videoModalDrive');
+    const videoModalCounter = document.getElementById('videoModalCounter');
+    const videoModalPrev = document.getElementById('videoModalPrev');
+    const videoModalNext = document.getElementById('videoModalNext');
+    const videoModalClose = document.getElementById('videoModalClose');
+    const isMobileView = () => window.matchMedia('(max-width: 780px)').matches;
+
+    let modalPlaylist = [];
+    let modalIndex = 0;
+
+    function renderModalVideo() {
+      const item = modalPlaylist[modalIndex];
+      if (!item) return;
+      videoModalTitle.textContent = item.title;
+      videoModalDrive.href = 'https://drive.google.com/file/d/' + item.id + '/view?usp=sharing';
+      videoModalCounter.textContent = (modalIndex + 1) + ' / ' + modalPlaylist.length;
+      videoModalPrev.disabled = modalIndex <= 0;
+      videoModalNext.disabled = modalIndex >= modalPlaylist.length - 1;
+      videoModalStage.innerHTML =
+        '<iframe src="https://drive.google.com/file/d/' + item.id + '/preview" ' +
+        'title="' + item.title + '" allow="autoplay; fullscreen; encrypted-media" ' +
+        'referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
+    }
+
+    function openVideoModal(list, index) {
+      resetAllVideos(null);
+      modalPlaylist = list;
+      modalIndex = Math.max(0, Math.min(index || 0, list.length - 1));
+      renderModalVideo();
+      videoModal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideoModal() {
+      videoModal.classList.remove('is-open');
+      videoModalStage.innerHTML = '';
+      document.body.style.overflow = '';
+    }
+
+    videoModalClose.addEventListener('click', closeVideoModal);
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) closeVideoModal();
+    });
+    videoModalPrev.addEventListener('click', () => {
+      if (modalIndex > 0) { modalIndex--; renderModalVideo(); }
+    });
+    videoModalNext.addEventListener('click', () => {
+      if (modalIndex < modalPlaylist.length - 1) { modalIndex++; renderModalVideo(); }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (!videoModal.classList.contains('is-open')) return;
+      if (e.key === 'Escape') closeVideoModal();
+    });
+
     document.addEventListener('click', (e) => {
       const reelBtn = e.target.closest('#playShowreelBtn');
       if (reelBtn) {
         const card = reelBtn.closest('#showreelCard');
         const box = card && card.querySelector('.vp-box');
         const vid = card && card.dataset.videoId;
-        if (box && vid) {
-          resetAllVideos(null);
-          box.innerHTML =
-            '<iframe src="https://drive.google.com/file/d/' + vid + '/preview" ' +
-            'title="Tushar Kulthe Featured Showreel" allow="autoplay; fullscreen; encrypted-media" ' +
-            'referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
+        if (vid) {
+          if (isMobileView()) {
+            window.open('https://drive.google.com/file/d/' + vid + '/view?usp=sharing', '_blank', 'noopener,noreferrer');
+          } else if (box) {
+            resetAllVideos(null);
+            box.innerHTML =
+              '<iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" src="https://drive.google.com/file/d/' + vid + '/preview" ' +
+              'title="Tushar Kulthe Featured Showreel" allow="autoplay; fullscreen; encrypted-media" ' +
+              'referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
+          }
         }
         return;
       }
@@ -3656,10 +4003,15 @@
       const title = slide.dataset.title || 'Video';
       if (!vid) return;
 
+      if (isMobileView()) {
+        window.open('https://drive.google.com/file/d/' + vid + '/view?usp=sharing', '_blank', 'noopener,noreferrer');
+        return;
+      }
+
       resetAllVideos(slide);
 
       box.innerHTML =
-        '<iframe src="https://drive.google.com/file/d/' + vid + '/preview" ' +
+        '<iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" src="https://drive.google.com/file/d/' + vid + '/preview" ' +
         'title="' + title + '" allow="autoplay; fullscreen; encrypted-media" ' +
         'referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
       slide.classList.add('is-playing');
