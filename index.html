@@ -649,6 +649,15 @@
     }
 
     /* Featured Showreel HUD Card */
+    .reel-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
     .reel-card {
       background: #0b1120;
       border-radius: var(--radius-lg);
@@ -1531,9 +1540,9 @@
       section { padding: 48px 0; scroll-margin-top: 108px; }
       .reel-hud-bar span:last-child { display: none; }
       .reel-card {
-        aspect-ratio: auto;
-        min-height: 292px;
-        padding: 62px 20px 40px;
+        aspect-ratio: 16 / 9;
+        min-height: 0;
+        padding: 0;
       }
       .reel-placeholder {
         padding: 0;
@@ -1706,25 +1715,15 @@
         <a href="https://drive.google.com/drive/folders/1WmDLzTz1SNXkixmaauhXbvHHvl1MMHVV" target="_blank" rel="noopener noreferrer" class="btn btn-outline">All Folders &nearr;</a>
       </div>
 
-      <!-- Featured Showreel HUD Viewport -->
-      <div class="reel-card">
-        <div class="reel-hud-bar">
-          <span><em class="rec-dot"></em> SHOWREEL &middot; MASTER CUT</span>
-          <span>RAW &rarr; FINAL COMP &middot; 24.00 FPS</span>
-        </div>
-        <div class="reel-placeholder">
-          <a href="https://drive.google.com/drive/folders/1WmDLzTz1SNXkixmaauhXbvHHvl1MMHVV" target="_blank" rel="noopener noreferrer" aria-label="Open Master Showreel Folder">
-            <div class="reel-play">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
-                <polygon points="8 5 19 12 8 19 8 5"/>
-              </svg>
-            </div>
-          </a>
-          <h3>Featured Showreel</h3>
-          <p>Browse selected edits, technical motion graphics, and multi-pass After Effects composites.</p>
-          <a href="https://drive.google.com/drive/folders/1WmDLzTz1SNXkixmaauhXbvHHvl1MMHVV" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Watch in Master Drive &nearr;</a>
-        </div>
-        <div class="reel-hud-bottom" aria-hidden="true"></div>
+      <!-- Featured Showreel Embedded Video -->
+      <div class="reel-card reel-embed">
+        <iframe
+          src="https://drive.google.com/file/d/1gvBAsRTcRp0-LWjblteNQ3BZopI_u79C/preview"
+          title="Tushar Kulthe Featured Showreel"
+          allow="autoplay; fullscreen"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
       </div>
 
       <!-- Interactive Filter Tabs -->
